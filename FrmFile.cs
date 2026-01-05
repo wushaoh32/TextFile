@@ -97,6 +97,8 @@ namespace TextFile
         private void btnShowSubDir_Click(object sender, EventArgs e)
         {
             string[] dirs = Directory.GetDirectories("S:\\Works\\VS2022\\Packages");
+            this.txtContent.Clear();
+            foreach(string item)
         }
     }
 }
